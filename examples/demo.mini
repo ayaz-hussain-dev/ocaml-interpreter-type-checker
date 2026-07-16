@@ -1,0 +1,6 @@
+# Higher-order function example
+let twice = fun (f : int -> int) ->
+  fun (x : int) -> f (f x)
+in
+let add_three = fun (n : int) -> n + 3 in
+twice add_three 10

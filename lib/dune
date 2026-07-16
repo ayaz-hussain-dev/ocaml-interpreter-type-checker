@@ -1,0 +1,3 @@
+(library
+ (name mini_lang)
+ (modules ast lexer parser typechecker evaluator interpreter))

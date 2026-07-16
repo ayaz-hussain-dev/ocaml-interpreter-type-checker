@@ -1,0 +1,4 @@
+(executable
+ (name main)
+ (public_name mini-lang)
+ (libraries mini_lang))
